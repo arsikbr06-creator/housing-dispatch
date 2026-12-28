@@ -1,0 +1,4 @@
+*.class
+*.db*
+__pycache__/
+lib/*.jar
