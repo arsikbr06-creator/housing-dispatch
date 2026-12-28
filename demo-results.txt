@@ -1,0 +1,40 @@
+> Python init
+READY
+> Python add-at NORMAL Подъезд № 1 Нет освещения
+NEW 1
+> Java add-at EMERGENCY Стояк № 2 Протечка
+NEW 2
+> Python assign worker-07
+ASSIGNED 2 worker-07
+> Java assign worker-08
+ASSIGNED 1 worker-08
+> Java list worker-07
+OPEN 2 ASSIGNED EMERGENCY worker-07 | Стояк № 2 | Протечка
+TOTAL 1
+> Java move 2 ASSIGNED IN_PROGRESS worker-07
+IN_PROGRESS 2
+> Python resolve 2 worker-07 Заменён клапан
+RESOLVED 2
+> Java move 2 RESOLVED CLOSED engineer
+CLOSED 2
+> Python show 2
+TICKET 2 CLOSED worker-07 Протечка
+PLACE Стояк № 2
+RESULT Заменён клапан
+EVENT NEW dispatcher
+EVENT ASSIGNED dispatcher
+EVENT IN_PROGRESS worker-07
+EVENT RESOLVED worker-07
+EVENT CLOSED engineer
+> Java show 2
+TICKET 2 CLOSED worker-07 Протечка
+PLACE Стояк № 2
+RESULT Заменён клапан
+EVENT NEW dispatcher
+EVENT ASSIGNED dispatcher
+EVENT IN_PROGRESS worker-07
+EVENT RESOLVED worker-07
+EVENT CLOSED engineer
+> Python list
+OPEN 1 ASSIGNED NORMAL worker-08 | Подъезд № 1 | Нет освещения
+TOTAL 1

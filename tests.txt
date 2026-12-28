@@ -1,0 +1,40 @@
+Python FIFO + foreign key OK
+Java FIFO + duplicate + transition OK
+Python -> Java OK | 2 3 1 | 3 tickets | 9 events
+TICKET 2 CLOSED worker-07 Leak
+PLACE Riser 2
+RESULT Replaced valve
+EVENT NEW dispatcher
+EVENT ASSIGNED dispatcher
+EVENT IN_PROGRESS worker-07
+EVENT RESOLVED worker-07
+EVENT CLOSED engineer
+Java -> Python OK | 2 3 1 | 3 tickets | 9 events
+TICKET 2 CLOSED worker-07 Leak
+PLACE Riser 2
+RESULT Replaced valve
+EVENT NEW dispatcher
+EVENT ASSIGNED dispatcher
+EVENT IN_PROGRESS worker-07
+EVENT RESOLVED worker-07
+EVENT CLOSED engineer
+Python unchanged OK add INVALID test
+Python unchanged OK add NORMAL  
+Python unchanged OK assign  
+Python unchanged OK show 99
+Python unchanged OK assign worker
+Python unchanged OK move 1 ASSIGNED CLOSED engineer
+Python unchanged OK resolve 1 worker Repair
+Python unchanged OK move 1 ASSIGNED IN_PROGRESS worker
+Python unchanged OK resolve 1 worker  
+Python unchanged OK resolve 1 worker Repair
+Java unchanged OK add INVALID test
+Java unchanged OK add NORMAL  
+Java unchanged OK assign  
+Java unchanged OK show 99
+Java unchanged OK assign worker
+Java unchanged OK move 1 ASSIGNED CLOSED engineer
+Java unchanged OK resolve 1 worker Repair
+Java unchanged OK move 1 ASSIGNED IN_PROGRESS worker
+Java unchanged OK resolve 1 worker  
+Java unchanged OK resolve 1 worker Repair
